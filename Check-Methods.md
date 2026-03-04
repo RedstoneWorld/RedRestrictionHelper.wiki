@@ -1,6 +1,4 @@
-# Check-Methods
-
-## Check by Restriction-Plugin API Handling
+# Check by Restriction-Plugin API Handling
 
 The goal of the framework is to help plugin developers perform restriction checks without each plugin having to implement and update its own processes for handling Restriction Plugin API queries.
 
@@ -12,11 +10,11 @@ Currently, this framework is new and under development. The following restrictio
 > [!NOTE]
 > More will follow in the future.
 
-## Check by Bukkit Fake-Event Call
+# Check by Bukkit Fake-Event Call
 
 This framework supports a different approach to checking building rights: A restriction check by send a fake-event call to the server.
 
-Querying all rights plugins is currently inperformant and not completely correct due to the different scenarios (_e.g. custom WorldGuard flags like `allow-break-blocks` of [RedWorldGuardFlags](https://github.com/RedstoneWorld/RedWorldGuardFlags) or custom features via add-ons for _BentoBox_). At the end, **we are interested in whether the player is allowed to build / interact at the corresponding location or not**. So, it's possible to use a test event to check whether the player is allowed to build at the target locations.
+Querying all rights plugins is currently inperformant and not completely correct due to the different scenarios (e.g. custom WorldGuard flags like `allow-break-blocks` of [RedWorldGuardFlags](https://github.com/RedstoneWorld/RedWorldGuardFlags) or custom features via add-ons for _BentoBox_). At the end, **we are interested in whether the player is allowed to build / interact at the corresponding location or not**. So, it's possible to use a test event to check whether the player is allowed to build at the target locations.
 
 Judging by the latest tests, this check works well to verify the permission of the player for the specified location with the target [Action-Type](https://github.com/RedstoneWorld/RedRestrictionHelper/blob/master/src/main/java/de/redstoneworld/redrestrictionhelper/enums/ActionTypes.java). The new check may be more correct for some cases, as it simply reflects the test result and does not refer to the theoretical processes of the individual restriction plugins.
 
