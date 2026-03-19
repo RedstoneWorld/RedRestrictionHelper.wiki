@@ -34,4 +34,4 @@
 
 ### CheckMethods `checkMethod`
 
-= The [CheckMethod](https://github.com/RedstoneWorld/RedRestrictionHelper/blob/master/src/main/java/de/redstoneworld/redrestrictionhelper/enums/CheckMethods.java) for the check. For more details, click [here](Check-Methods.md).
+= The [CheckMethod](https://github.com/RedstoneWorld/RedRestrictionHelper/blob/master/src/main/java/de/redstoneworld/redrestrictionhelper/enums/CheckMethods.java) for the check. For more details, click [here](/RedstoneWorld/RedRestrictionHelper/wiki/Check-Methods).
